@@ -1,0 +1,6 @@
+{
+  "name": "Genius AI Workspace",
+  "description": "An elite interactive coding assistant sandbox featuring secure full-stack Gemini chat, live HTML/Tailwind play sandbox, RegExp match tester, and JSON formatter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
